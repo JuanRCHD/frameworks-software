@@ -1,0 +1,34 @@
+Hazme un programa de java que se juegue en la consola de desarrollo en el cual se den una cantidad de partes de una linea de código y una pista de que hacer para que alguien que este aprendiendo a programar aprenda a familiarizarse con los comandos de java, o preguntas de conceptos de java los cuales seran de opcion multiple que se respondan con un solo numero y se tendran 3 vidas al iniciar reprecentadas por ❤️. ejemplo:
+
+--------------------------------------------------------------------------------------
+❤️❤️❤️
+RACHA: 67
+Puntos: 0
+Pista: Poner un texto
+
+1. .setText
+2. ("Hola mundo")
+3. textField
+4. ;
+
+
+
+Ordénalos: 3 1 2 4
+
+CORRECTO textField.setText("Hola mundo"); es el comando buscado
+
+Ganaste 12 puntos
+--------------------------------------------------------------------------------------
+
+Que haya mas de 15 distintos comandos posibles y que cada ronda sea una pregunta distinta, asi como un sistema de puntos que deje pedir una pista cada 5 puntos que se pedira poniendo una p en lugar de la respuesta que a su vez dara una de las respuestas en caso de ser de ordenar y quitara una opcion en caso de ser de opcion multiple o comprar un comodin por 30 puntos que se pedira poniendo una c en lugar de la respuesta que dejara saltar la pregunta y que evitara que pierdas la racha a cambio de una significante cantidad de puntos y cada que se responde te dice cuántos puntos ganaste en la ronda que acaba de pasar y se sume al contador de puntos y si te equivocas te baje 2 puntos y quitara 1 vida, cada número correcto da un punto mas, para pedir un pista se pone una p en donde van los números y se ponga el primer numero de la ronda.
+
+Además agrega un sistema de rachas de respuestas correctas, las cuales cada ronda muestre cuanto de racha llevas, y te agregue un multiplicador de hasta x2 para los puntos cuando llegas a 4 de racha y un x3 a las 10 de racha, y si falla en una ronda que borre la racha y el multiplicador vuelva a x1.
+
+Abra un comando que se dara cuando el jugador en lugar de responder ponga "gg" para que verifique los puntos que tiene, en la primera vez que gane debera tener 150 puntos, y cada ronda seran 50 mas y cada que se gane con el comando gg se sumara a las partidas ganadas, a su vez cada que se gane se tendra un comodin extra que nos deje saltar una pregunta para evitar perder la racha que llevamos, si llegamos a perder todas las vidas se perdera la racha de partidas ganadas y se iniciara de cero en los puntos para ganar con 150.
+
+Este juego iniciara con un menu que a su vez mostrara las partidas completas ganadas asi como los puntos necesarios para poder ganar en la ronda siguiente, por lo que cada que se gane con gg se ira al menu de inicio otra vez y se actualizaran los contadores de rondas ganadas y puntos necesarion. El menú tendra el siguiente aspecto: 
+--------------------------------------------------------------------------------------
+Menú de inicio
+Rondas ganadas: 67
+Puntos para ganar la ronda: 3500
+Deseas iniciar? Y/N

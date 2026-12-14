@@ -1,0 +1,402 @@
+--------------------------------------------------------------------------------------
+Menú de inicio
+Rondas ganadas: 0
+Puntos para ganar la ronda: 150
+Comodines guardados: 0
+Comandos: p = pista (5 pts) | c = comodín (gratis si tienes, si no 30 pts) | gg = cobrar la victoria
+Deseas iniciar? Y/N Y
+--------------------------------------------------------------------------------------
+❤❤❤
+RACHA: 0  (x1)
+Puntos: 0 / 150
+Pregunta: ¿Qué bloque atrapa una excepción?
+
+1. finally
+2. try
+3. catch
+4. throw
+
+Respuesta: 3
+
+CORRECTO catch es la respuesta
+
+Ganaste 3 puntos (3 x1)
+Puntos totales: 3 | Racha: 1
+--------------------------------------------------------------------------------------
+❤❤❤
+RACHA: 1  (x1)
+Puntos: 3 / 150
+Pista: Crear un arreglo de 5 enteros
+
+1.  numeros
+2.  int[5]
+3.  new
+4.  =
+5. ;
+6. int[]
+
+Ordénalos: 6 1 4 3 2 5
+
+CORRECTO int[] numeros = new int[5]; es el comando buscado
+
+Ganaste 6 puntos (6 x1)
+Puntos totales: 9 | Racha: 2
+--------------------------------------------------------------------------------------
+❤❤❤
+RACHA: 2  (x1)
+Puntos: 9 / 150
+Pista: Mostrar una ventana con un mensaje
+
+1. JOptionPane
+2. "Listo")
+3. (null, 
+4. ;
+5. .showMessageDialog
+
+Ordénalos: 1
+Entrada no válida. Usa cada número del 1 al 5 una sola vez, separados por espacios (o p, c, gg).
+Ordénalos: 1 5 3 2 4
+
+CORRECTO JOptionPane.showMessageDialog(null, "Listo"); es el comando buscado
+
+Ganaste 5 puntos (5 x1)
+Puntos totales: 14 | Racha: 3
+--------------------------------------------------------------------------------------
+❤❤❤
+RACHA: 3  (x1)
+Puntos: 14 / 150
+Pista: Declarar una clase pública
+
+1.  class
+2.  {
+3. public
+4.  Persona
+
+Ordénalos: 4 1 4 2
+Entrada no válida. Usa cada número del 1 al 4 una sola vez, separados por espacios (o p, c, gg).
+Ordénalos: 3 1 4 2
+
+CORRECTO public class Persona { es el comando buscado
+
+Ganaste 8 puntos (4 x2)
+Puntos totales: 22 | Racha: 4
+--------------------------------------------------------------------------------------
+❤❤❤
+RACHA: 4  (x2)
+Puntos: 22 / 150
+Pista: Escribir el método principal
+
+1.  static
+2. public
+3.  main
+4.  void
+5. (String[] args)
+
+Ordénalos: 2 1 4 5 3
+
+INCORRECTO public static void main(String[] args) es el comando buscado
+Perdiste 2 puntos y 1 vida. La racha vuelve a 0.
+Puntos totales: 20
+--------------------------------------------------------------------------------------
+❤❤
+RACHA: 0  (x1)
+Puntos: 20 / 150
+Pista: Generar un número aleatorio entre 0 y 1
+
+1. .random()
+2.  =
+3.  Math
+4. double r
+5. ;
+
+Ordénalos: 4 2 3 1 5
+
+CORRECTO double r = Math.random(); es el comando buscado
+
+Ganaste 5 puntos (5 x1)
+Puntos totales: 25 | Racha: 1
+--------------------------------------------------------------------------------------
+❤❤
+RACHA: 1  (x1)
+Puntos: 25 / 150
+Pregunta: ¿Qué modificador limita el acceso a la misma clase?
+
+1. public
+2. protected
+3. static
+4. private
+
+Respuesta: 4
+
+CORRECTO private es la respuesta
+
+Ganaste 3 puntos (3 x1)
+Puntos totales: 28 | Racha: 2
+--------------------------------------------------------------------------------------
+❤❤
+RACHA: 2  (x1)
+Puntos: 28 / 150
+Pregunta: ¿Qué instrucción sale de un ciclo?
+
+1. break
+2. continue
+3. exit
+4. stop
+
+Respuesta: 1
+
+CORRECTO break es la respuesta
+
+Ganaste 3 puntos (3 x1)
+Puntos totales: 31 | Racha: 3
+--------------------------------------------------------------------------------------
+❤❤
+RACHA: 3  (x1)
+Puntos: 31 / 150
+Pista: Poner un texto en un campo de texto
+
+1. .setText
+2. ("Hola mundo")
+3. ;
+4. textField
+
+Ordénalos: 4 1 2 3
+
+CORRECTO textField.setText("Hola mundo"); es el comando buscado
+
+Ganaste 8 puntos (4 x2)
+Puntos totales: 39 | Racha: 4
+--------------------------------------------------------------------------------------
+❤❤
+RACHA: 4  (x2)
+Puntos: 39 / 150
+Pista: Importar la clase Scanner
+
+1. .util
+2. ;
+3.  java
+4. .Scanner
+5. import
+
+Ordénalos: 5 3 1 4 2
+
+CORRECTO import java.util.Scanner; es el comando buscado
+
+Ganaste 10 puntos (5 x2)
+Puntos totales: 49 | Racha: 5
+--------------------------------------------------------------------------------------
+❤❤
+RACHA: 5  (x2)
+Puntos: 49 / 150
+Pregunta: ¿Cuál es el primer índice de un arreglo?
+
+1. Depende de su tamaño
+2. -1
+3. 0
+4. 1
+
+Respuesta: 3
+
+CORRECTO 0 es la respuesta
+
+Ganaste 6 puntos (3 x2)
+Puntos totales: 55 | Racha: 6
+--------------------------------------------------------------------------------------
+❤❤
+RACHA: 6  (x2)
+Puntos: 55 / 150
+Pista: Devolver el resultado de una suma
+
+1.  a
+2. ;
+3.  b
+4.  +
+5. return
+
+Ordénalos: 5 1 4 3 2
+
+CORRECTO return a + b; es el comando buscado
+
+Ganaste 10 puntos (5 x2)
+Puntos totales: 65 | Racha: 7
+--------------------------------------------------------------------------------------
+❤❤
+RACHA: 7  (x2)
+Puntos: 65 / 150
+Pregunta: ¿Qué tipo de dato guarda verdadero o falso?
+
+1. int
+2. String
+3. char
+4. boolean
+
+Respuesta: 4
+
+CORRECTO boolean es la respuesta
+
+Ganaste 6 puntos (3 x2)
+Puntos totales: 71 | Racha: 8
+--------------------------------------------------------------------------------------
+❤❤
+RACHA: 8  (x2)
+Puntos: 71 / 150
+Pista: Imprimir un mensaje en consola
+
+1. ;
+2. .out
+3. .println
+4. ("Hola")
+5. System
+
+Ordénalos: 5 2 3 4 1
+
+CORRECTO System.out.println("Hola"); es el comando buscado
+
+Ganaste 10 puntos (5 x2)
+Puntos totales: 81 | Racha: 9
+--------------------------------------------------------------------------------------
+❤❤
+RACHA: 9  (x2)
+Puntos: 81 / 150
+Pregunta: ¿Qué palabra se usa para heredar de otra clase?
+
+1. extends
+2. import
+3. implements
+4. inherits
+
+Respuesta: 1
+
+CORRECTO extends es la respuesta
+
+Ganaste 9 puntos (3 x3)
+Puntos totales: 90 | Racha: 10
+--------------------------------------------------------------------------------------
+❤❤
+RACHA: 10  (x3)
+Puntos: 90 / 150
+Pista: Declarar una cadena de texto
+
+1. String
+2.  =
+3. ;
+4.  "Ana"
+5.  nombre
+
+Ordénalos: 1 5 2 4 3
+
+CORRECTO String nombre = "Ana"; es el comando buscado
+
+Ganaste 15 puntos (5 x3)
+Puntos totales: 105 | Racha: 11
+--------------------------------------------------------------------------------------
+❤❤
+RACHA: 11  (x3)
+Puntos: 105 / 150
+Pista: Obtener el largo de un texto
+
+1.  =
+2.  texto
+3. ;
+4. int largo
+5. .length()
+
+Ordénalos: 4 1 2 5 3
+
+CORRECTO int largo = texto.length(); es el comando buscado
+
+Ganaste 15 puntos (5 x3)
+Puntos totales: 120 | Racha: 12
+--------------------------------------------------------------------------------------
+❤❤
+RACHA: 12  (x3)
+Puntos: 120 / 150
+Pregunta: ¿Qué es el encapsulamiento?
+
+1. Crear muchas clases
+2. Repetir código en un ciclo
+3. Convertir tipos de datos
+4. Ocultar los datos y controlar su acceso
+
+Respuesta: 4
+
+CORRECTO Ocultar los datos y controlar su acceso es la respuesta
+
+Ganaste 9 puntos (3 x3)
+Puntos totales: 129 | Racha: 13
+--------------------------------------------------------------------------------------
+❤❤
+RACHA: 13  (x3)
+Puntos: 129 / 150
+Pista: Declarar un número con decimales
+
+1.  9.99
+2. double
+3. ;
+4.  precio
+5.  =
+
+Ordénalos: 2 4 5 1 3
+
+CORRECTO double precio = 9.99; es el comando buscado
+
+Ganaste 15 puntos (5 x3)
+Puntos totales: 144 | Racha: 14
+--------------------------------------------------------------------------------------
+❤❤
+RACHA: 14  (x3)
+Puntos: 144 / 150
+Pregunta: ¿Qué palabra declara una constante?
+
+1. const
+2. static
+3. final
+4. fixed
+
+Respuesta: 3
+
+CORRECTO final es la respuesta
+
+Ganaste 9 puntos (3 x3)
+Puntos totales: 153 | Racha: 15
+--------------------------------------------------------------------------------------
+❤❤
+RACHA: 15  (x3)
+Puntos: 153 / 150
+¡Ya alcanzaste la meta! Escribe gg para ganar.
+Pregunta: ¿Qué palabra crea un nuevo objeto?
+
+1. this
+2. create
+3. new
+4. class
+
+Respuesta: 3
+
+CORRECTO new es la respuesta
+
+Ganaste 9 puntos (3 x3)
+Puntos totales: 162 | Racha: 16
+--------------------------------------------------------------------------------------
+❤❤
+RACHA: 16  (x3)
+Puntos: 162 / 150
+¡Ya alcanzaste la meta! Escribe gg para ganar.
+Pregunta: ¿Qué operador compara si dos enteros son iguales?
+
+1. !=
+2. =>
+3. =
+4. ==
+
+Respuesta: gg
+--------------------------------------------------------------------------------------
+¡GG! Ganaste la ronda con 162 puntos.
+Recibes 1 comodín. La siguiente meta es de 200 puntos.
+--------------------------------------------------------------------------------------
+Menú de inicio
+Rondas ganadas: 1
+Puntos para ganar la ronda: 200
+Comodines guardados: 1
+Comandos: p = pista (5 pts) | c = comodín (gratis si tienes, si no 30 pts) | gg = cobrar la victoria
+Deseas iniciar? Y/N 
